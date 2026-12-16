@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diez Dimensiones — las 10 dimensiones del video, una por una: qué está bien y qué está mal</title>
 <meta name="description" content="El video dice que hay 10 dimensiones, pero cuenta 11. Mira cada dimensión animada con un sello que indica si está bien o mal. Debajo verás qué falla en cada caso y la fuente.">
 <meta property="og:title" content="El video habla de 10 dimensiones, pero cuenta 11. Solo 5 tienen base científica.">
-<meta property="og:description" content="Las 11 dimensiones del video popular, una por una, con animaciones y un sello que indica si están bien o mal. De la 0 a la 4 hay ciencia. De la 5 a la 10 hay ficción. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/dez-dimensoes/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/dez-dimensoes/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/dez-dimensoes/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/dez-dimensoes/guia/es/">
+<meta property="og:description" content="Las 11 dimensiones del video popular, una por una, con animaciones y un sello que indica si están bien o mal. De la 0 a la 4 hay ciencia. De la 5 a la 10 hay ficción. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-dez-dimensoes/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-dez-dimensoes/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-dez-dimensoes/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-dez-dimensoes/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -183,7 +184,7 @@
   .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
   .msgs{display:grid;gap:10px;margin-top:6px}
   .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
-  .msg u{color:#53bdeb;text-decoration:underline}
+  .msg u{color:#697B93;text-decoration:underline}
   .lista{list-style:none;margin:0;padding:0}
   .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
   .lista li:first-child{border-top:none}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -368,9 +369,7 @@
   <span class="marca">
     <a class="logo" href="#top">🌌 Diez Dimensiones</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">Las 11 dimensiones</a><a href="#importantes">Lo que está mal</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -768,13 +767,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el archivo https://github.com/inematds/dez-dimensoes/blob/main/fisica.md . Compara lo que dice un video popular sobre las dimensiones, de la 0 a la 10, con lo que dice la ciencia. Te voy a decir qué dimensión me pareció extraña. Explícala con palabras sencillas, en un máximo de 8 líneas. Dime si se midió, si es una teoría sin confirmar o si es un invento del video. Indica también de dónde viene la información. Si no lo sabes o no puedes abrir el archivo, dilo. No inventes nada. El archivo está en portugués; respóndeme en español.</pre>
+<pre id="pedidoTxt">Lee el archivo https://github.com/linnoff88-dev/arckhe-dez-dimensoes/blob/main/fisica.md . Compara lo que dice un video popular sobre las dimensiones, de la 0 a la 10, con lo que dice la ciencia. Te voy a decir qué dimensión me pareció extraña. Explícala con palabras sencillas, en un máximo de 8 líneas. Dime si se midió, si es una teoría sin confirmar o si es un invento del video. Indica también de dónde viene la información. Si no lo sabes o no puedes abrir el archivo, dilo. No inventes nada. El archivo está en portugués; respóndeme en español.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Prefieres leerlo sin usar IA?</h3><p class="mut">Lee <a href="https://github.com/inematds/dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">la comparación entre el video y la ciencia</a> (en portugués) y <a href="https://github.com/inematds/dez-dimensoes/blob/main/pesquisa.md" target="_blank" rel="noopener">las fuentes</a> (en portugués).</p></div>
-<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">Puedes leerlo sin instalar nada. El repositorio (la carpeta pública del proyecto en GitHub) está en <a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">github.com/inematds/dez-dimensoes</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">En el <a href="https://github.com/inematds/dez-dimensoes/blob/main/README.es.md" target="_blank" rel="noopener">README</a> se explica cómo se hizo el proyecto y de dónde viene cada dato.</p></div>
+<div class="bloco"><h3>¿Prefieres leerlo sin usar IA?</h3><p class="mut">Lee <a href="https://github.com/linnoff88-dev/arckhe-dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">la comparación entre el video y la ciencia</a> (en portugués) y <a href="https://github.com/linnoff88-dev/arckhe-dez-dimensoes/blob/main/pesquisa.md" target="_blank" rel="noopener">las fuentes</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">Puedes leerlo sin instalar nada. El repositorio (la carpeta pública del proyecto en GitHub) está en <a href="https://github.com/linnoff88-dev/arckhe-dez-dimensoes" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-dez-dimensoes</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">En el <a href="https://github.com/linnoff88-dev/arckhe-dez-dimensoes/blob/main/README.es.md" target="_blank" rel="noopener">README</a> se explica cómo se hizo el proyecto y de dónde viene cada dato.</p></div>
 </div>
 </div></div></section>
 
@@ -791,7 +790,7 @@
 <div class="numero"><b>0</b><span>dimensiones extra observadas hasta hoy, tanto en el acelerador LHC como en las pruebas de gravedad a distancias menores a 1 milímetro (CERN Courier, 2017).</span></div>
 <div class="numero"><b>5 de 11</b><span>puntos del video tienen base científica: del 0 al 4. Los otros 6 no.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Fuentes, con enlaces y detalles sobre lo que se leyó en cada una: <a href="https://github.com/inematds/dez-dimensoes/blob/main/pesquisa.md" target="_blank" rel="noopener">pesquisa.md</a> (en portugués) (consulta del 15 de diciembre de 2026).</p>
+<p class="sub" style="font-size:.93rem">Fuentes, con enlaces y detalles sobre lo que se leyó en cada una: <a href="https://github.com/linnoff88-dev/arckhe-dez-dimensoes/blob/main/pesquisa.md" target="_blank" rel="noopener">pesquisa.md</a> (en portugués) (consulta del 15 de diciembre de 2026).</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -808,18 +807,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>¿Cuál de las dimensiones del video creías que era real según la ciencia?</h2>
-<p>La guía Diez Dimensiones está gratis en inema.club, directamente en internet.</p>
+<p>La guía Diez Dimensiones está gratis en arckhe, directamente en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción para tu IA</a></div>
-<p class="tresv"><a href="#jeitos">Las 11 dimensiones</a><a href="https://github.com/inematds/dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">El video × la ciencia</a> (en portugués)<a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">El proyecto en GitHub</a></p>
+<p class="tresv"><a href="#jeitos">Las 11 dimensiones</a><a href="https://github.com/linnoff88-dev/arckhe-dez-dimensoes/blob/main/fisica.md" target="_blank" rel="noopener">El video × la ciencia</a> (en portugués)<a href="https://github.com/linnoff88-dev/arckhe-dez-dimensoes" target="_blank" rel="noopener">El proyecto en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Diez Dimensiones · guía de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/dez-dimensoes" target="_blank" rel="noopener">GitHub</a>
+    <span>Diez Dimensiones · guía de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-dez-dimensoes" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

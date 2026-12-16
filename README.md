@@ -1,6 +1,6 @@
 # Dez Dimensões: o vídeo, uma por uma, certo ou errado
 
-[![As 10 dimensões: o vídeo, uma por uma, certo ou errado](guia/assets/banner.jpg)](https://inematds.github.io/dez-dimensoes/guia/)
+[![As 10 dimensões: o vídeo, uma por uma, certo ou errado](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dez-dimensoes/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ O vídeo das 10 dimensões que circula nas redes diz 10 e conta 11: vai do 0 ao 
 
 ## 📖 Guia
 
-**https://inematds.github.io/dez-dimensoes/guia/**
+**https://linnoff88-dev.github.io/arckhe-dez-dimensoes/guia/**
 
 ## Ficou dúvida? Cole este pedido na sua IA (ChatGPT, Claude ou Gemini)
 
 ```
-Leia o arquivo https://github.com/inematds/dez-dimensoes/blob/main/fisica.md . Ele compara o que um vídeo popular diz sobre as dimensões, do 0 ao 10, com o que a ciência diz. Vou te dizer qual dimensão ficou estranha para mim. Explique em linguagem simples, em até 8 linhas, e diga se aquilo foi medido, se é teoria sem confirmação ou se é invenção do vídeo, e de onde vem a informação. Se você não souber ou não conseguir abrir o arquivo, diga isso; não invente.
+Leia o arquivo https://github.com/linnoff88-dev/arckhe-dez-dimensoes/blob/main/fisica.md . Ele compara o que um vídeo popular diz sobre as dimensões, do 0 ao 10, com o que a ciência diz. Vou te dizer qual dimensão ficou estranha para mim. Explique em linguagem simples, em até 8 linhas, e diga se aquilo foi medido, se é teoria sem confirmação ou se é invenção do vídeo, e de onde vem a informação. Se você não souber ou não conseguir abrir o arquivo, diga isso; não invente.
 ```
 
-**Onde baixar?** Não há nada para instalar: é texto. O repositório é https://github.com/inematds/dez-dimensoes.
+**Onde baixar?** Não há nada para instalar: é texto. O repositório é https://github.com/linnoff88-dev/arckhe-dez-dimensoes.
 
 ## Conteúdo
 - [`fisica.md`](fisica.md): as 11 dimensões do vídeo, uma por uma: o que ele diz, o selo (certo ou errado) e o que a ciência diz; depois, os 4 erros explicados.
@@ -33,7 +33,7 @@ O vídeo das 10 dimensões é de terceiro e foi só o ponto de partida: este rep
 
 Sem programa nem dependências: o projeto é texto (`fisica.md`, `pesquisa.md`) e uma página HTML estática (`guia/`). As animações são CSS e um laço `requestAnimationFrame` dentro da própria página, sem biblioteca. As imagens (banners, foto do topo e fotos dos perfis) vieram do Codex `image_gen` pela assinatura.
 
-Conferir a página localmente: abra `guia/index.html` no navegador. Conferência automática do padrão INEMA: `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/dez-dimensoes`.
+Conferir a página localmente: abra `guia/index.html` no navegador. Conferência automática do padrão ARCKHÉ AI: `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/dez-dimensoes`.
 
 ## O processo, do início ao fim
 
@@ -42,11 +42,11 @@ Conferir a página localmente: abra `guia/index.html` no navegador. Conferência
 3. 🧠 **Foco** (16/12/2026): explicar as 11 dimensões do vídeo, uma por uma, com certo ou errado e o porquê de cada erro. A escada de decisão da versão de 15/12 saiu; o kit de validação de informações vira um projeto à parte. Registro em `~/projetos/output/dez-dimensoes-guia/FOCO.md`.
 4. 🤖 **Tabela**: `fisica.md` com as 11 e os 4 erros. Feito.
 5. 🤖 **Imagens**: banners (`gerar-banner.sh` da skill `projetos-landing-guia`) e foto do topo pelo Codex `image_gen`. Feito.
-6. 🧠 **Guia PT/EN/ES**: `novo-guia.py dez-dimensoes --monta` e `--idiomas` (tradução pelo `inema-traduz`); conferência com `pronto-para-revisar.py ~/projetos/dez-dimensoes`. Feito.
+6. 🧠 **Guia PT/EN/ES**: `novo-guia.py dez-dimensoes --monta` e `--idiomas` (tradução pelo `arckhe-traduz`); conferência com `pronto-para-revisar.py ~/projetos/dez-dimensoes`. Feito.
 7. 🤖 **Revisor independente**: agente novo com o modelo de `~/.claude/runbooks/revisor-independente.md` e o pedido do Nei entre aspas; nota em `revisor-nota.py`. Feito.
-8. ⚙️ **Publicação**: repositório público `inematds/dez-dimensoes`, GitHub Pages pelo Actions (`.github/workflows/pages.yml`), a cada push na `main`.
+8. ⚙️ **Publicação**: repositório público `linnoff88-dev/dez-dimensoes`, GitHub Pages pelo Actions (`.github/workflows/pages.yml`), a cada push na `main`.
 9. 🤖 **Vídeo explicativo**: `/explicavideo` no inemaccbot; quando sair, entra na seção de vídeo do guia. A fazer.
-10. 🧠 **Portal e Telegram**: card no inema.club (`atualiza-portal`) e tópico no Telegram, com o OK do Nei. A fazer.
+10. 🧠 **Portal e Telegram**: card no arckhe (`atualiza-portal`) e tópico no Telegram, com o OK do Nei. A fazer.
 
 ## Limites
 
@@ -56,4 +56,4 @@ Visões: Roadmap (este guia e o `fisica.md`) · Kit: não há (o kit de validaç
 
 ---
 
-Feito pelo [INEMA.CLUB](https://inema.club). Grátis e aberto.
+Feito pelo [ARCKHÉ AI](https://arckhe). Grátis e aberto.
